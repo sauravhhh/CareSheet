@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CareSheet — General health information</title>
+<meta name="description" content="Select fever, cold, stomach, teeth, ear skin or feet and see general information, medicine information and questions to ask a doctor.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><span class="logo">+</span><span>CareSheet</span></div>
+    <h1>Select a problem.<br>See general information.</h1>
+    <p>Fever, cold, stomach, teeth, ear skin, feet and more — general medicine information, warning signs and questions to ask a doctor.</p>
+    <div class="disclaimer"><strong>Doctor disclaimer:</strong> General information only. This website does not diagnose, prescribe or replace a doctor or pharmacist. Always confirm medicine, dose and treatment with a qualified doctor, especially for children, pregnancy, old age, allergies, liver/kidney problems, or other medicines. In emergency call <a href="tel:112">112</a>.</div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card">
+    <h2>What is the problem?</h2>
+    <div id="chips" class="chips" role="tablist" aria-label="Select problem"></div>
+    <label class="search"><span>Search</span><input id="search" type="search" placeholder="Type fever, cough, acidity..." autocomplete="off"></label>
+  </section>
+
+  <section id="detail" class="card detail" aria-live="polite"></section>
+
+  <section class="card">
+    <h2>Before taking any medicine</h2>
+    <ul class="check">
+      <li>Check allergy, expiry date and the label warnings.</li>
+      <li>Tell the doctor/pharmacist about pregnancy, liver/kidney problems, asthma, ulcer, BP/diabetes medicines and alcohol use.</li>
+      <li>Do not combine two medicines with the same ingredient.</li>
+      <li>Do not take antibiotics, steroids or sleeping medicines without a doctor.</li>
+      <li>If symptoms are severe, new, worsening or not improving, see a doctor.</li>
+    </ul>
+    <div class="actions">
+      <button id="copyBtn" type="button">Copy doctor questions</button>
+      <button id="printBtn" type="button" class="secondary">Print / Save PDF</button>
+    </div>
+    <p id="toast" class="toast" role="status"></p>
+  </section>
+</main>
+<footer>Made with ❤️ by <a href="https://sauravhhh.com/">sauravhhh</a></footer>
+<script src="script.js?v=1"></script>
+</body>
+</html>
